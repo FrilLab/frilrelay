@@ -1,0 +1,13 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+.frilrelay/
+*.log
+node_modules/
+dist/
+coverage/
+__pycache__/
+*.pyc
+.venv/
+target/
